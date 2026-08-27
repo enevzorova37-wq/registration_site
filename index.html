@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registration</title>
+    <link rel="stylesheet" href="registration.site.css">
+</head>
+<body>
+    <main class="registration">
+        <form class="registration1" action="registor.html" method="get">
+            <h1>регистрация</h1>
+            <p class="anketa">заполните форму регистрации</p>   
+            <div class="form"> <!--имя-->
+                <label for="username">ваше имя</label>
+                <input id="username" name="username" type="text" placeholder="лайт" required>                
+            </div>
+            <div class="form">  <!--почта-->
+                <label for="email">электронная почта</label> 
+                <input id="email" name="email" type="email" placeholder="mail" required>          
+            </div>
+
+            <div class="form">  <!--пароль-->
+                <label for="password">пароль</label>
+                <input id="password" name="password" type="password" placeholder="пароль" required minlength="5">                
+            </div>
+
+            <div class="form"> <!--возраст-->
+                <label for="age">ваш возраст</label>
+                <input id="age" name="age" type="number" min="1" max="100" placeholder="введите возраст" required> 
+            </div>
+
+            <div class="form"> <!--направление-->
+                <label for="direct">направление обучения</label>
+                <select id="direct" name="direct" required> 
+                    <option value="">выберите направление</option>
+                    <option value="c++">c++</option>
+                    <option value="python">python</option>                    
+                    <option value="java script">java script</option>   
+                    <option value="pascal">pascal</option>   
+                </select>
+            </div>
+
+            <fieldset>
+                <legend>формат обучения</legend>
+                <label class="choise">
+                    <input type="radio" name="form" value="online" required> online <!--формат-->  
+                </label>
+                <label class="choise">               
+                    <input type="radio" name="form" value="online" required> offline 
+                </label>
+            </fieldset>
+ 
+            
+            <fieldset>
+                <legend>известные языки</legend>
+                <label class="choise">
+                    <input type="checkbox" name="lang" value="c++" > c++ <!--изученное-->  
+                </label>
+
+                <label class="choise">               
+                    <input type="checkbox" name="lang" value="pyton" > pyton 
+                </label>
+
+                 <label class="choise">               
+                    <input type="checkbox" name="lang" value="pascal" > pascal 
+                 </label>
+
+                <label class="choise">               
+                    <input type="checkbox" name="lang" value="java script" > java script
+                </label>
+            </fieldset>
+
+               <textarea id="mm" name="mm" rows="5" placeholder="вы можете написать свой отзыв" ></textarea> 
+
+                 <label class="agree">               
+                    <input type="checkbox" name="agree" required > согласен 
+                </label>
+
+            <div class="button">
+                <button class="registration" type="submit">зарегистрироваться</button>
+                <button class="delate" type="reset">очистить</button>
+            </div>
+
+
+        </form>
+
+
+
+    </main>
+
+</body>
+</html>

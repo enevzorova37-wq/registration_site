@@ -1,0 +1,100 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: white;
+}
+
+.registration {
+    min-height: 100vh;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    padding: 40px 20px;
+
+}
+.registration1 {
+    width: 100%;
+    max-width: 550px;
+    padding: 20px;
+    background-color: rgb(252, 252, 250);
+    border: 1px solid #000000;
+    border-radius: 15px;
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1 );
+}
+
+.anketa {
+    text-align: center;
+    color:grey;
+    margin-bottom: 30px;
+}
+
+.form {
+    display:flex;
+    gap: 8px;
+    flex-direction: column;
+}
+
+.form label{
+    color:grey;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    background-color: antiquewhite;
+    border: 1px solid #000000;
+    border-radius: 15px;
+    width: 100%;
+    padding: 12px 14 px;
+    font-family: inherit;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+     border-color: #476ff1;
+
+     box-shadow: 0 0 0 4px rgba(71, 111, 241, 0.15);
+}
+
+fieldset {
+    background-color: antiquewhite;
+    border: 1px solid #000000;
+    border-radius: 15px;
+    padding: 12px 14px;
+    margin: 10px 0;
+    width: 100%;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+fieldset legend {
+    color: grey;
+    font-weight: bold;
+    padding: 0 6px;
+    font-size: 16px;
+}
+
+fieldset .choise {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-right: 16px;
+    color: #333;
+    font-size: 16px;
+}
+
+.button {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    justify-content: center;
+}
